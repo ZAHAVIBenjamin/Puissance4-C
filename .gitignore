@@ -1,0 +1,20 @@
+---
+
+## 🚫 Fichier `.gitignore` (Ignorer les fichiers inutiles)
+
+Créez un fichier nommé **`.gitignore`** dans la racine de votre projet (assurez-vous d'inclure le point `.` au début du nom). Ce fichier empêche Git de suivre des fichiers qui ne sont pas essentiels au code source.
+
+```gitignore
+# Fichiers binaires et exécutables
+*.exe
+*.out
+puissance4
+
+# Fichiers objets
+*.o
+*.obj
+
+# Fichiers de débogage et temporaires (si vous utilisez un IDE)
+*.tmp
+*~
+# Sauf si nécessaire, ajoutez ici les dossiers de votre IDE (ex: .vscode/)
